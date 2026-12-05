@@ -25,7 +25,7 @@ add('ladybug', 'hero', dict(fr=['Ladybug'], en=['Ladybug'], pt=['Ladybug'], es=[
     ['חיפושית', 'ליידיבאג'], 'f',
     'The Hebrew dub translates "Ladybug" into Hebrew (TV Tropes, DubNameChange). User calls the show "החיפושית המופלאה".')
 add('cat_noir', 'hero', dict(fr=['Chat Noir'], en=['Cat Noir'], pt=['Cat Noir'], es=['Cat Noir']),
-    ['החתול השחור', 'קאט נואר', 'שה נואר'], 'm')
+    ['קאט נואר', 'החתול השחור', 'שה נואר'], 'm', 'Used as "קאט נואר" in the translated season-7 episodes.')
 add('rena_rouge', 'hero', ALL('Rena Rouge'), ['רנה רוז\'', 'רנה רוג\''], 'f')
 add('carapace', 'hero', ALL('Carapace'), ['קרפאס', 'שריון'], 'm')
 add('queen_bee', 'hero', dict(fr=['Queen Bee'], en=['Queen Bee'], pt=['Queen Bee', 'Abelha Rainha'], es=['Queen Bee']),
@@ -133,6 +133,33 @@ add('school', 'place', dict(fr=['Collège Françoise Dupont'], en=['Françoise D
                            pt=['Colégio Françoise Dupont'], es=['Colegio Françoise Dupont']), ['תיכון פרנסואז דופון'])
 add('grand_paris', 'place', dict(fr=['Grand Paris'], en=['Le Grand Paris'], pt=['Grand Paris'], es=['Grand Paris']), ['מלון גרנד פריז'])
 add('liberty', 'place', ALL('Liberty'), ['הליברטי'], '', 'Luka and Juleka\'s houseboat.')
+
+# ---------------------------------------------------------------- season 7 (chosen while translating "Camilo", S7E7)
+# Hebrew forms below are the ones used in that episode's reviewed subtitles, kept so later episodes match.
+# They are translations, not confirmed official Hebrew-dub names.
+add('c_camilo', 'character', dict(fr=['Camilo Pista', 'Camilo'], en=['Camilo Pista', 'Camilo'], pt=['Camilo Pista', 'Camilo', 'Camelo Pista'],
+                                  es=['Camilo Pista', 'Camilo']), ['קמילו פיסטה', 'קמילו'], 'm', "Nathalie's adoptive father, member of the Kingdom.")
+add('c_tomoe', 'character', dict(fr=['Tsurugi'], en=['Tsurugi'], pt=['Tsurugi', 'Tissurugi'], es=['Tsurugi']), ['צורוגי'], 'f')
+add('c_andre', 'character', dict(fr=['André Glacier', 'André le glacier'], en=['André Glacier', 'André the Ice Cream Man'],
+                                 pt=['André Sorveteiro'], es=['André Heladero']), ['אנדרה מוכר הגלידה'], 'm')
+add('chrysalis', 'villain', dict(fr=['Chrysalide'], en=['Chrysalis'], pt=['Crisálida', 'Crisales'], es=['Crisálida']), ['כריסליס'], 'f')
+add('weredad', 'villain', dict(fr=['Loup-Papa'], en=['Weredad'], pt=['Lobo Pai'], es=['Lobo Papá']), ['אבא זאב'], 'm', "Tom's akumatized form.")
+add('qilin', 'villain', dict(fr=['Qilin'], en=['Qilin'], pt=['Qilin', 'Chilin'], es=['Qilin']), ["צ'ילין"], 'f', "Sabine's akumatized form.")
+add('absolute_dad', 'villain', dict(fr=['Papa Absolu'], en=['Absolute Dad'], pt=['Papai Absoluto'], es=['Papá Absoluto']), ['האבא המוחלט', 'אבא מוחלט'], 'm')
+add('bogeyman', 'villain', dict(fr=['Croque-mitaine'], en=['Bogeyman'], pt=['Bicho Papão'], es=['Coco']), ['הבובו'], 'm')
+add('kingdom', 'term', dict(fr=['le Royaume'], en=['the Kingdom'], pt=['o reino', 'reino'], es=['el reino']), ['הממלכה'], '', 'Secret society after the Miraculous.')
+add('sumikaisu', 'term', dict(fr=['Sumikaisu'], en=['Sumikaisu'], pt=['Sumikaisu', 'Sumecaiço'], es=['Sumikaisu']), ['סומיקאיסו'], '', 'Magical memory tattoo.')
+add('ultra_akuma', 'term', dict(fr=['Ultrakuma'], en=['Ultrakuma'], pt=['Ultracuma', 'Ultrakuma'], es=['Ultrakuma']), ['אולטרה-אקומה'])
+add('magic_charm', 'term', dict(fr=['talismans magiques'], en=['magic charms'], pt=['talismãs mágicos', 'talismã mágico'], es=['talismanes mágicos']),
+    ['הקמעות הקסומים', 'קמע קסום'])
+add('miraculars', 'term', dict(fr=['Miraculeurs'], en=['Miraculers'], pt=['Miraculars', 'Miraculares'], es=['Miraculers']), ['המופלאים'])
+add('de_evilize', 'phrase', dict(fr=['Il est temps de désévilliser'], en=['Time to de-evilize'], pt=['Hora de aniquilar a maldade'],
+                                 es=['Es hora de desmalignizar']), ['הגיע הזמן לסלק את הרוע!'])
+add('dark_wings_fall', 'phrase', dict(fr=['Ailes sombres, tombez'], en=['Dark wings, fall'], pt=['Asas negras caem', 'Asas negras, caiam'],
+                                      es=['Alas oscuras, caed']), ['כנפיים אפלות, היעלמו!'])
+add('detransform', 'phrase', dict(fr=['Détransformation'], en=['Detransformation'], pt=['Metamorfose reversa'], es=['Destransformación']), ['ביטול שינוי!'])
+add('double_transform', 'phrase', dict(fr=['double transformation'], en=['double transformation'], pt=['metamorfose dupla'], es=['doble transformación']),
+    ['שינוי כפול!'])
 
 json.dump(dict(name='Miraculous: Tales of Ladybug & Cat Noir', version=1, entries=E),
           open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'miraculous.json'), 'w', encoding='utf-8'),

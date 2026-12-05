@@ -46,13 +46,13 @@
     ]
    },
    "he": [
-    "החתול השחור",
     "קאט נואר",
+    "החתול השחור",
     "שה נואר"
    ],
    "status": "unverified",
    "gender": "m",
-   "note": "",
+   "note": "Used as \"קאט נואר\" in the translated season-7 episodes.",
    "rewrite": {}
   },
   {
@@ -2830,6 +2830,450 @@
    "status": "unverified",
    "gender": "",
    "note": "Luka and Juleka's houseboat.",
+   "rewrite": {}
+  },
+  {
+   "id": "c_camilo",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Camilo Pista",
+     "Camilo"
+    ],
+    "en": [
+     "Camilo Pista",
+     "Camilo"
+    ],
+    "pt": [
+     "Camilo Pista",
+     "Camilo",
+     "Camelo Pista"
+    ],
+    "es": [
+     "Camilo Pista",
+     "Camilo"
+    ]
+   },
+   "he": [
+    "קמילו פיסטה",
+    "קמילו"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "Nathalie's adoptive father, member of the Kingdom.",
+   "rewrite": {}
+  },
+  {
+   "id": "c_tomoe",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Tsurugi"
+    ],
+    "en": [
+     "Tsurugi"
+    ],
+    "pt": [
+     "Tsurugi",
+     "Tissurugi"
+    ],
+    "es": [
+     "Tsurugi"
+    ]
+   },
+   "he": [
+    "צורוגי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_andre",
+   "type": "character",
+   "names": {
+    "fr": [
+     "André Glacier",
+     "André le glacier"
+    ],
+    "en": [
+     "André Glacier",
+     "André the Ice Cream Man"
+    ],
+    "pt": [
+     "André Sorveteiro"
+    ],
+    "es": [
+     "André Heladero"
+    ]
+   },
+   "he": [
+    "אנדרה מוכר הגלידה"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "chrysalis",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Chrysalide"
+    ],
+    "en": [
+     "Chrysalis"
+    ],
+    "pt": [
+     "Crisálida",
+     "Crisales"
+    ],
+    "es": [
+     "Crisálida"
+    ]
+   },
+   "he": [
+    "כריסליס"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "weredad",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Loup-Papa"
+    ],
+    "en": [
+     "Weredad"
+    ],
+    "pt": [
+     "Lobo Pai"
+    ],
+    "es": [
+     "Lobo Papá"
+    ]
+   },
+   "he": [
+    "אבא זאב"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "Tom's akumatized form.",
+   "rewrite": {}
+  },
+  {
+   "id": "qilin",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Qilin"
+    ],
+    "en": [
+     "Qilin"
+    ],
+    "pt": [
+     "Qilin",
+     "Chilin"
+    ],
+    "es": [
+     "Qilin"
+    ]
+   },
+   "he": [
+    "צ'ילין"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "Sabine's akumatized form.",
+   "rewrite": {}
+  },
+  {
+   "id": "absolute_dad",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Papa Absolu"
+    ],
+    "en": [
+     "Absolute Dad"
+    ],
+    "pt": [
+     "Papai Absoluto"
+    ],
+    "es": [
+     "Papá Absoluto"
+    ]
+   },
+   "he": [
+    "האבא המוחלט",
+    "אבא מוחלט"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "bogeyman",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Croque-mitaine"
+    ],
+    "en": [
+     "Bogeyman"
+    ],
+    "pt": [
+     "Bicho Papão"
+    ],
+    "es": [
+     "Coco"
+    ]
+   },
+   "he": [
+    "הבובו"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "kingdom",
+   "type": "term",
+   "names": {
+    "fr": [
+     "le Royaume"
+    ],
+    "en": [
+     "the Kingdom"
+    ],
+    "pt": [
+     "o reino",
+     "reino"
+    ],
+    "es": [
+     "el reino"
+    ]
+   },
+   "he": [
+    "הממלכה"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "Secret society after the Miraculous.",
+   "rewrite": {}
+  },
+  {
+   "id": "sumikaisu",
+   "type": "term",
+   "names": {
+    "fr": [
+     "Sumikaisu"
+    ],
+    "en": [
+     "Sumikaisu"
+    ],
+    "pt": [
+     "Sumikaisu",
+     "Sumecaiço"
+    ],
+    "es": [
+     "Sumikaisu"
+    ]
+   },
+   "he": [
+    "סומיקאיסו"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "Magical memory tattoo.",
+   "rewrite": {}
+  },
+  {
+   "id": "ultra_akuma",
+   "type": "term",
+   "names": {
+    "fr": [
+     "Ultrakuma"
+    ],
+    "en": [
+     "Ultrakuma"
+    ],
+    "pt": [
+     "Ultracuma",
+     "Ultrakuma"
+    ],
+    "es": [
+     "Ultrakuma"
+    ]
+   },
+   "he": [
+    "אולטרה-אקומה"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "magic_charm",
+   "type": "term",
+   "names": {
+    "fr": [
+     "talismans magiques"
+    ],
+    "en": [
+     "magic charms"
+    ],
+    "pt": [
+     "talismãs mágicos",
+     "talismã mágico"
+    ],
+    "es": [
+     "talismanes mágicos"
+    ]
+   },
+   "he": [
+    "הקמעות הקסומים",
+    "קמע קסום"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "miraculars",
+   "type": "term",
+   "names": {
+    "fr": [
+     "Miraculeurs"
+    ],
+    "en": [
+     "Miraculers"
+    ],
+    "pt": [
+     "Miraculars",
+     "Miraculares"
+    ],
+    "es": [
+     "Miraculers"
+    ]
+   },
+   "he": [
+    "המופלאים"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "de_evilize",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Il est temps de désévilliser"
+    ],
+    "en": [
+     "Time to de-evilize"
+    ],
+    "pt": [
+     "Hora de aniquilar a maldade"
+    ],
+    "es": [
+     "Es hora de desmalignizar"
+    ]
+   },
+   "he": [
+    "הגיע הזמן לסלק את הרוע!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "dark_wings_fall",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Ailes sombres, tombez"
+    ],
+    "en": [
+     "Dark wings, fall"
+    ],
+    "pt": [
+     "Asas negras caem",
+     "Asas negras, caiam"
+    ],
+    "es": [
+     "Alas oscuras, caed"
+    ]
+   },
+   "he": [
+    "כנפיים אפלות, היעלמו!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "detransform",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Détransformation"
+    ],
+    "en": [
+     "Detransformation"
+    ],
+    "pt": [
+     "Metamorfose reversa"
+    ],
+    "es": [
+     "Destransformación"
+    ]
+   },
+   "he": [
+    "ביטול שינוי!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "double_transform",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "double transformation"
+    ],
+    "en": [
+     "double transformation"
+    ],
+    "pt": [
+     "metamorfose dupla"
+    ],
+    "es": [
+     "doble transformación"
+    ]
+   },
+   "he": [
+    "שינוי כפול!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
    "rewrite": {}
   }
  ]
