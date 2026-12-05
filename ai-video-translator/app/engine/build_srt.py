@@ -134,7 +134,17 @@ def main():
     for e in merged:
         if 'lines' in e:
             final.append(e); continue
-        queue = [(e['start'], e['end'], e['text'])]
+        # a speaker change inside one line, written "first speaker. -second speaker" → Netflix dialogue layout
+        parts = [p.strip() for p in re.split(r'\s+-(?=\S)', e['text']) if p.strip()]
+        if len(parts) == 2 and all(len(p) <= a.max_chars - 1 for p in parts):
+            final.append(dict(start=e['start'], end=e['end'], lines=['-' + parts[0], '-' + parts[1]])); continue
+        if len(parts) >= 2:                                    # too long for one screen: one subtitle per speaker
+            tot = sum(len(p) for p in parts); s = e['start']; queue = []
+            for p in parts:
+                t = s + (e['end'] - e['start']) * len(p) / tot
+                queue.append((s, t, p)); s = t
+        else:
+            queue = [(e['start'], e['end'], e['text'])]
         while queue:
             s, t, txt = queue.pop(0)
             lines = break_lines(txt, a.max_chars)
