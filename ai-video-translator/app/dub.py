@@ -7,7 +7,7 @@ dub.py — Hebrew dubbing, fully offline.
 3. Fit every line into its time slot (speed up to 1.45x, never earlier than the cue start).
 4. Mix: background (ducked a further 8 dB under speech to hide voice bleed) + Hebrew voices.
 """
-import json, os, subprocess, wave, urllib.request
+import json, os, subprocess, sys, wave, urllib.request
 import numpy as np
 
 SR = 44100
@@ -81,6 +81,26 @@ def separate(video, out_dir, progress=None):
     return bg
 
 
+def separate_isolated(video, out_dir, progress=None):
+    """Run separate() in a child process: the UVR model needs ~7 GB while it runs, and a separate
+    process gives all of it back to the system when it exits (the web server stays small)."""
+    bg = os.path.join(out_dir, 'background.wav')
+    if os.path.exists(bg):
+        return bg
+    code = ('import sys, dub; dub.separate(sys.argv[1], sys.argv[2], '
+            'lambda f: print("P", round(f, 3), flush=True))')
+    proc = subprocess.Popen([sys.executable, '-c', code, video, out_dir], cwd=os.path.dirname(os.path.abspath(__file__)),
+                            stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    for line in proc.stdout:
+        if line.startswith('P ') and progress:
+            progress(float(line.split()[1]))
+    err = proc.stderr.read()
+    if proc.wait() != 0 or not os.path.exists(bg):
+        raise RuntimeError('הפרדת קול נכשלה' + (' (חסר זיכרון: צריך כ-8GB פנויים)' if proc.returncode in (-9, 137) else '') +
+                           ': ' + err.strip()[-400:])
+    return bg
+
+
 _VOICE = None
 
 
@@ -118,7 +138,7 @@ def fit(x, slot):
 def dub(video, cues, he, speaker_voices, out_dir, progress=None):
     """cues: [{id,start,end,speaker}] ; he: {id: text}. Returns path to dubbed audio (m4a)."""
     os.makedirs(out_dir, exist_ok=True)
-    bg_path = separate(video, out_dir, (lambda p: progress(0.5 * p)) if progress else None)
+    bg_path = separate_isolated(video, out_dir, (lambda p: progress(0.5 * p)) if progress else None)
     bg = read_audio(bg_path)
     n = bg.shape[1]
     voice = np.zeros(n, np.float32)

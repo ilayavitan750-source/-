@@ -266,6 +266,13 @@ def get_engine(cfg):
         return _ENGINES[key]
 
 
+def release_engines():
+    import gc
+    with _LOCK:
+        _ENGINES.clear()
+    gc.collect()
+
+
 def default_nllb():
     try:
         ram = os.sysconf('SC_PAGE_SIZE') * os.sysconf('SC_PHYS_PAGES') / 1e9

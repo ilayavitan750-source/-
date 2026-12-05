@@ -118,6 +118,7 @@ def st_translate(pid, P):
     # consistency report
     flags = sum(1 for v in tr.values() if any(f in v.get('flags', []) for f in ('low_confidence', 'term_lost')))
     log(pid, f'תרגום הושלם. {flags} שורות מסומנות לבדיקה.')
+    mt.release_engines()                                  # give the translation model's RAM back before dubbing
 
 
 def st_subtitles(pid, P):
