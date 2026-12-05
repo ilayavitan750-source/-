@@ -190,7 +190,9 @@ def clone_lines(cues, he, vocals, out_dir, py, progress=None):
         text = (he.get(c['id']) or '').strip()
         if not text or c['speaker'] not in refs:
             continue
-        src = os.path.join(d, f"in_{c['id']}.wav"); out = os.path.join(d, f"out_{c['id']}.wav")
+        import hashlib                                    # text in the name: an edited line is spoken again
+        h = hashlib.md5((text + '|' + refs[c['speaker']][0]).encode()).hexdigest()[:8]
+        src = os.path.join(d, f"in_{c['id']}_{h}.wav"); out = os.path.join(d, f"out_{c['id']}_{h}.wav")
         if not os.path.exists(src) and not os.path.exists(out):
             f0 = refs[c['speaker']][1]
             pitch = min(1.9, max(0.75, (f0 or PIPER_F0) / PIPER_F0))
