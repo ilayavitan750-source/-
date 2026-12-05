@@ -146,6 +146,30 @@ def glossary_for(mode):
     return Glossary(entries)
 
 
+def asr_prompt(mode, max_chars=800):
+    """Names the speech recogniser should spell right (Whisper's initial prompt): your own entries first, then the
+    knowledge base's characters, kwamis, heroes, villains and terms, in every source language, shortest list first."""
+    entries = merged_entries('personal') + (merged_entries('miraculous') if mode == 'miraculous' else [])
+    rank = {'user': 0, 'kb+user': 0, 'character': 1, 'kwami': 2, 'hero': 3, 'villain': 3, 'term': 4}
+    entries.sort(key=lambda e: (rank.get(e.get('source'), 9) if e.get('source') != 'kb' else rank.get(e.get('type'), 4)))
+    seen, out, n = set(), [], 0
+    for e in entries:
+        if e.get('type') in ('phrase', 'power', 'place'):
+            continue
+        per_entry = 0
+        for lang in ('en', 'fr', 'pt', 'es', 'heard'):
+            for name in (e.get('names') or {}).get(lang, []):
+                import unicodedata
+                key = ''.join(ch for ch in unicodedata.normalize('NFD', name.lower()) if not unicodedata.combining(ch))
+                if key in seen or len(name) > 30 or per_entry >= 2:
+                    continue
+                per_entry += 1
+                if n + len(name) + 2 > max_chars:
+                    return ', '.join(out) + '.'
+                seen.add(key); out.append(name); n += len(name) + 2
+    return ', '.join(out) + '.'
+
+
 def upsert_entry(book, entry):
     """entry: {id?, type, names{lang:[…]}, he:[…], gender, note}. KB ids → stored as override."""
     with _lock:

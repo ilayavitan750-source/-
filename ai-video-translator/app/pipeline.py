@@ -60,7 +60,7 @@ def st_transcribe(pid, P):
            '--model', s.get('whisper_model') or 'auto']
     p = store.get_project(pid)
     if p['mode'] == 'miraculous':
-        cmd += ['--prompt', 'Marinette, Adrien, Ladybug, Cat Noir, Chat Noir, Tikki, Plagg, Hawk Moth, Alya, Nino, Chloé, akuma, Miraculous.']
+        cmd += ['--prompt', store.asr_prompt('miraculous')]
     proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, bufsize=1)
     for line in proc.stdout:
         line = line.strip()
@@ -129,9 +129,24 @@ def st_subtitles(pid, P):
         for k in sorted(tr, key=int):
             f.write(f"{k}\t{(tr[k].get('he') or '…').replace(chr(9), ' ').replace(chr(10), ' ')}\n")
     srt = os.path.join(P['out'], 'subtitles_he.srt')
-    subprocess.run([sys.executable, os.path.join(ENGINE_DIR, 'build_srt.py'), P['cues'], tsv, srt, '--lang', 'he'],
-                   check=True, capture_output=True)
+    shots = os.path.join(P['work'], 'shots.json')
+    if not os.path.exists(shots):
+        log(pid, 'מאתר מעברי סצנות כדי לתזמן כתוביות לחיתוכים')
+        try:
+            json.dump(shot_changes(P['src']), open(shots, 'w'))
+        except Exception as ex:                                # timing to cuts is a refinement, never a blocker
+            log(pid, f'איתור מעברי סצנות נכשל ({ex}); ממשיך בלי'); json.dump([], open(shots, 'w'))
+    subprocess.run([sys.executable, os.path.join(ENGINE_DIR, 'build_srt.py'), P['cues'], tsv, srt, '--lang', 'he',
+                    '--shots', shots], check=True, capture_output=True)
     open(os.path.join(P['out'], 'subtitles_he.vtt'), 'w', encoding='utf-8').write(srt_to_vtt(open(srt, encoding='utf-8').read()))
+
+
+def shot_changes(video, threshold=0.3):
+    """Times (s) of camera cuts, from ffmpeg's scene score on a small, low-frame-rate copy of the picture."""
+    out = subprocess.run(['ffmpeg', '-nostdin', '-v', 'info', '-i', video, '-an', '-sn',
+                          '-vf', f"scale=320:-2,select='gt(scene,{threshold})',showinfo", '-f', 'null', '-'],
+                         capture_output=True, text=True).stderr
+    return [round(float(t), 3) for t in re.findall(r'pts_time:([\d.]+)', out)]
 
 
 def srt_to_vtt(srt):

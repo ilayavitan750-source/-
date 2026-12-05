@@ -21,11 +21,13 @@
    },
    "he": [
     "חיפושית",
+    "החיפושית",
+    "ליידי באג",
     "ליידיבאג"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "The Hebrew dub translates \"Ladybug\" into Hebrew (TV Tropes, DubNameChange). User calls the show \"החיפושית המופלאה\".",
+   "note": "The Hebrew dub translates \"Ladybug\" into Hebrew (TV Tropes, DubNameChange). User calls the show \"החיפושית המופלאה\". Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -46,13 +48,14 @@
     ]
    },
    "he": [
-    "קאט נואר",
+    "חתול שחור",
     "החתול השחור",
+    "קאט נואר",
     "שה נואר"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "Used as \"קאט נואר\" in the translated season-7 episodes.",
+   "note": "Used as \"קאט נואר\" in the translated season-7 episodes. Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -73,12 +76,13 @@
     ]
    },
    "he": [
+    "רינה רוז'",
     "רנה רוז'",
     "רנה רוג'"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -129,9 +133,9 @@
     "מלכת הדבורים",
     "קווין בי"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -154,9 +158,9 @@
    "he": [
     "ויפריון"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -179,9 +183,9 @@
    "he": [
     "ריוקו"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -205,9 +209,9 @@
    "he": [
     "פגסוס"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -230,9 +234,9 @@
    "he": [
     "באניקס"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -308,12 +312,13 @@
     ]
    },
    "he": [
+    "עש לילה",
     "הוק מות'",
     "הפרפר"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "French original: Le Papillon (the Butterfly).",
+   "note": "French original: Le Papillon (the Butterfly). Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -336,9 +341,9 @@
    "he": [
     "מאיורה"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -388,9 +393,9 @@
     "מונרך",
     "המונרך"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1516,9 +1521,9 @@
    "he": [
     "טיקי"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1541,9 +1546,9 @@
    "he": [
     "פלאג"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1564,11 +1569,12 @@
     ]
    },
    "he": [
+    "ווייז",
     "וייז"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1591,9 +1597,9 @@
    "he": [
     "טריקס"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1616,9 +1622,9 @@
    "he": [
     "פולן"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1641,9 +1647,9 @@
    "he": [
     "נורו"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1666,9 +1672,9 @@
    "he": [
     "דוסו"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1691,9 +1697,9 @@
    "he": [
     "סאס"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1716,9 +1722,9 @@
    "he": [
     "לונג"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1741,9 +1747,9 @@
    "he": [
     "קאלקי"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1766,9 +1772,9 @@
    "he": [
     "פלאף"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1791,9 +1797,9 @@
    "he": [
     "מולו"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1814,11 +1820,12 @@
     ]
    },
    "he": [
+    "ז'ופו",
     "שופו"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1841,9 +1848,9 @@
    "he": [
     "רואר"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1866,9 +1873,9 @@
    "he": [
     "זיגי"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1891,9 +1898,9 @@
    "he": [
     "בארק"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1916,9 +1923,9 @@
    "he": [
     "סטומפ"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1941,9 +1948,9 @@
    "he": [
     "דייזי"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1966,9 +1973,9 @@
    "he": [
     "אוריקו"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -1990,12 +1997,13 @@
     ]
    },
    "he": [
-    "מירקולוס",
-    "מופלא"
+    "מופלא",
+    "המופלאים",
+    "מירקולוס"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "Magic jewels that give powers.",
+   "note": "Magic jewels that give powers. Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -2020,11 +2028,12 @@
     ]
    },
    "he": [
-    "קוואמי"
+    "קוואמי",
+    "קוואמים"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -2049,11 +2058,12 @@
     ]
    },
    "he": [
-    "אקומה"
+    "אקומה",
+    "אקומות"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -2882,11 +2892,13 @@
     ]
    },
    "he": [
+    "טסורוגי",
+    "טומואה טסורוגי",
     "צורוגי"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -2935,11 +2947,12 @@
     ]
    },
    "he": [
+    "כריסאליס",
     "כריסליס"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "",
+   "note": "Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -2960,11 +2973,12 @@
     ]
    },
    "he": [
+    "אב זאב",
     "אבא זאב"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "m",
-   "note": "Tom's akumatized form.",
+   "note": "Tom's akumatized form. Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {
@@ -2988,9 +3002,9 @@
    "he": [
     "צ'ילין"
    ],
-   "status": "unverified",
+   "status": "verified",
    "gender": "f",
-   "note": "Sabine's akumatized form.",
+   "note": "Sabine's akumatized form. Official Hebrew dub name (he.wikipedia).",
    "rewrite": {}
   },
   {

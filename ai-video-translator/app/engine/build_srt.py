@@ -98,6 +98,7 @@ def main():
     ap.add_argument('cues'); ap.add_argument('translation'); ap.add_argument('out')
     ap.add_argument('--lang', default='he'); ap.add_argument('--max-chars', type=int, default=42)
     ap.add_argument('--cps', type=float, default=17.0); ap.add_argument('--fps', type=float, default=24.0)
+    ap.add_argument('--shots', default=None, help='JSON list of shot-change times (s): starts/ends snap to cuts')
     a = ap.parse_args()
 
     cues = json.load(open(a.cues, encoding='utf-8'))
@@ -164,6 +165,27 @@ def main():
         if nxt - end < 0.5:                                     # close small gaps (chaining)
             end = nxt - gap
         e['end'] = max(end, min(e['end'], nxt - gap))
+
+    # 3b) snap to shot changes (professional practice: a subtitle that starts or ends within ~half a second of a cut
+    #     starts exactly on the cut / ends 2 frames before it, so it does not flash across the cut)
+    cuts = sorted(json.load(open(a.shots))) if a.shots else []
+    if cuts:
+        import bisect
+        near = lambda t, lo, hi: [c for c in cuts[max(0, bisect.bisect_left(cuts, t - lo) - 1):bisect.bisect_right(cuts, t + hi) + 1]
+                                  if t - lo <= c <= t + hi]
+        snapped = 0
+        for k, e in enumerate(final):
+            prev_end = final[k - 1]['end'] if k else 0.0
+            nxt = final[k + 1]['start'] if k + 1 < len(final) else e['end'] + 10
+            c = near(e['start'], 0.5, 0.3)                      # start a little early/late of a cut → on the cut
+            if c and c[0] >= prev_end + gap and e['end'] - c[0] >= 5 / 6:
+                e['start'] = c[0]; snapped += 1
+            c = near(e['end'], 0.5, 0.5)                        # end close to a cut → 2 frames before it
+            if c:
+                new_end = c[-1] - gap
+                if new_end - e['start'] >= max(5 / 6, 0.6 * sum(len(l) for l in e['lines']) / a.cps) and new_end <= nxt - gap:
+                    e['end'] = new_end; snapped += 1
+        print(f'{len(cuts)} shot changes, {snapped} subtitle edges snapped to cuts')
 
     # 4) write
     rtl = a.lang in RTL

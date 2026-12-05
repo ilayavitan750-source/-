@@ -161,6 +161,27 @@ add('detransform', 'phrase', dict(fr=['Détransformation'], en=['Detransformatio
 add('double_transform', 'phrase', dict(fr=['double transformation'], en=['double transformation'], pt=['metamorfose dupla'], es=['doble transformación']),
     ['שינוי כפול!'])
 
+# ---------------------------------------------------------------- official Hebrew dub names (Disney+ Israel, 2022)
+# Source: Hebrew Wikipedia, "המופלאה: הרפתקאות ליידי באג – דמויות" and the series article (cast table with Hebrew
+# voice actors), read 2026-12-05. These override the earlier guesses and are marked verified.
+OFFICIAL = {
+    'ladybug': ['חיפושית', 'החיפושית', 'ליידי באג'], 'cat_noir': ['חתול שחור', 'החתול השחור'],
+    'hawk_moth': ['עש לילה'], 'monarch': ['מונרך'], 'chrysalis': ['כריסאליס'], 'mayura': ['מאיורה'],
+    'rena_rouge': ["רינה רוז'"], 'viperion': ['ויפריון'], 'ryuko': ['ריוקו'], 'queen_bee': ['מלכת הדבורים'],
+    'pegasus': ['פגסוס'], 'bunnyx': ['באניקס'], 'weredad': ['אב זאב'], 'qilin': ["צ'ילין"],
+    'miraculous': ['מופלא', 'המופלאים', 'מירקולוס'], 'kwami': ['קוואמי', 'קוואמים'], 'akuma': ['אקומה', 'אקומות'],
+    'c_tomoe': ['טסורוגי', 'טומואה טסורוגי'],
+    'k_tikki': ['טיקי'], 'k_plagg': ['פלאג'], 'k_trixx': ['טריקס'], 'k_wayzz': ['ווייז'], 'k_pollen': ['פולן'],
+    'k_nooroo': ['נורו'], 'k_duusu': ['דוסו'], 'k_longg': ['לונג'], 'k_sass': ['סאס'], 'k_xuppu': ["ז'ופו"],
+    'k_mullo': ['מולו'], 'k_kaalki': ['קאלקי'], 'k_daizzi': ['דייזי'], 'k_fluff': ['פלאף'], 'k_roaar': ['רואר'],
+    'k_barkk': ['בארק'], 'k_orikko': ['אוריקו'], 'k_ziggy': ['זיגי'], 'k_stompp': ['סטומפ'],
+}
+for e in E:
+    if e['id'] in OFFICIAL:
+        e['he'] = OFFICIAL[e['id']] + [h for h in e['he'] if h not in OFFICIAL[e['id']]]
+        e['status'] = 'verified'
+        e['note'] = (e.get('note', '') + ' Official Hebrew dub name (he.wikipedia).').strip()
+
 json.dump(dict(name='Miraculous: Tales of Ladybug & Cat Noir', version=1, entries=E),
           open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'miraculous.json'), 'w', encoding='utf-8'),
           ensure_ascii=False, indent=1)
