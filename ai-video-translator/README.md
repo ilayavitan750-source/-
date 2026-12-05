@@ -22,6 +22,12 @@
 
 ## התקנה
 
+### הכי פשוט (Windows / Mac)
+1. מתקינים [Docker Desktop](https://www.docker.com/products/docker-desktop/) ופותחים אותו.
+2. ב-Windows לוחצים פעמיים על `start-windows.bat`. ב-Mac מריצים בטרמינל `./start-mac-linux.sh`.
+3. בוחרים סיסמה. בהפעלה הראשונה יורדים כ-7GB של מודלים (20–40 דקות), ואז האתר נפתח בכתובת `http://localhost:8000`.
+4. מהטלפון (באותה רשת Wi-Fi) נכנסים ל-`http://<כתובת-המחשב>:8000`.
+
 ### Docker (מומלץ)
 ```bash
 git clone <this repo> && cd ai-video-translator
