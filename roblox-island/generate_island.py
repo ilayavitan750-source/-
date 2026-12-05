@@ -159,14 +159,14 @@ for x in range(X0, X1):
         if r > 1.0:
             continue
         # base plateau rising toward the back and the left
-        h = 6.0 + (-z) * 0.08 + (-x) * 0.015 + (n_h(x, z) - 0.5) * 4
+        h = 10.0 + (-z) * 0.1 + (-x) * 0.02 + (n_h(x, z) - 0.5) * 4
         if z < -18:
             h += 3
         if x < -38:
             h += 2.5
         # front lowlands
         if z > 16:
-            h -= (z - 16) * 0.35
+            h = max(h - (z - 16) * 0.3, 4)
         kind = "grass"
         # beaches: front-left and front-centre lobes
         bl = ((x + 24) / 15) ** 2 + ((z - 33) / 7) ** 2
@@ -176,25 +176,25 @@ for x in range(X0, X1):
             kind = "sand"
         # right-front grass cliffs stay tall
         if x > 32 and z > 8:
-            h = max(h, 5.5 + (n_h(x * 2, z * 2) - 0.5) * 3)
+            h = max(h, 8 + (n_h(x * 2, z * 2) - 0.5) * 4 - max(0, z - 26) * 0.4)
             kind = "grass"
         # left-front grassy cliff
         if x < -40 and z > 6:
-            h = max(h, 4.5 + (n_h(x * 2, z) - 0.5) * 2)
+            h = max(h, 7 + (n_h(x * 2, z) - 0.5) * 3)
             kind = "grass"
         # coastline drop
-        if r > 0.94 and kind == "grass":
-            h = max(h - 1, 3)
+        if r > 0.95 and kind == "grass":
+            h = max(h - 2, 4)   # small grassy ledge at the cliff foot
         # volcano
         d = math.hypot(x - VOLC[0], (z - VOLC[1]) * 1.15)
         if d < 17:
-            cone = 27 - d * 1.15 + (n_h(x * 3, z * 3) - 0.5) * 2.5
+            cone = 31 - d * 1.05 + (n_h(x * 3, z * 3) - 0.5) * 2.5
             if d < 3.6:
-                cone = 22
+                cone = 27
             if cone > h:
                 h = cone
                 kind = "volcano"
-        heights[(x, z)] = int(round(h))
+        heights[(x, z)] = max(int(round(h)), 1)
         surface[(x, z)] = kind
 
 # cove / inlet between the two beaches
@@ -319,9 +319,9 @@ for (x, z), h in heights.items():
             name = pick("sand") if top else ("sand1" if y > -2 else "stone0")
         elif kind == "volcano":
             v = n_lava(x * 1.0, z * 1.0 + y * 0.6)
-            if v > 0.72:
-                name = "magma" if v > 0.82 else pick("netherrack")
-            elif v > 0.6 and y > 10:
+            if v > 0.74:
+                name = "magma" if v > 0.9 else pick("netherrack")
+            elif v > 0.66 and y > 16:
                 name = pick("netherrack")
             else:
                 name = pick("basalt")
@@ -344,8 +344,8 @@ for (x, z), h in heights.items():
 for x in range(VOLC[0] - 4, VOLC[0] + 5):
     for z in range(VOLC[1] - 4, VOLC[1] + 5):
         if math.hypot(x - VOLC[0], (z - VOLC[1]) * 1.15) < 3.3:
-            for y in range(20, 23):
-                setv(x, y, z, "lava" if y == 22 else "magma")
+            for y in range(24, 27):
+                setv(x, y, z, "lava" if y == 26 else "magma")
 # lava rivulets down the front face
 for sx in (VOLC[0] - 2, VOLC[0] + 3):
     for step in range(0, 14):
@@ -616,7 +616,7 @@ def far_enough(x, z, d):
 
 
 attempts = 0
-while attempts < 9000 and len(placed) < 150:
+while attempts < 9000 and len(placed) < 105:
     attempts += 1
     x = rng.randint(X0 + 4, X1 - 4)
     z = rng.randint(Z0 + 4, Z1 - 4)
@@ -635,7 +635,7 @@ while attempts < 9000 and len(placed) < 150:
     roll = rng.random()
     if x < -36 and roll < 0.35:
         tall_tree(x, z, g, rng.randint(9, 14))
-    elif roll < 0.55 or z < -15:
+    elif roll < 0.5 or (z < -15 and roll < 0.75):
         spruce(x, z, g, rng.randint(9, 16))
     else:
         oak(x, z, g, rng.randint(4, 6), rng.choice([2, 3, 3]))
