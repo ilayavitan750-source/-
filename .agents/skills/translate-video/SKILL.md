@@ -71,6 +71,28 @@ exactly one cue; cues never span two speakers.
    - Numbers as people say them in subtitles (בתשע, עשרים דקות).
 4. Every id must be present. `build_srt.py` refuses to build if any cue is missing.
 
+### TV series: keep every episode consistent (`tm.py`)
+
+Keep one folder per series (e.g. `series/<show>/`) with `glossary.tsv` (names, places,
+catchphrases → one Hebrew spelling) and `memory.tsv` (every translated line so far).
+
+```bash
+python3 $S/tm.py prefill "$OUT/{base}_cues.json" series/<show> "$OUT/{base}_he.tsv"   # reuse known lines
+#   → translate only the ids in {base}_todo.txt and append them to {base}_he.tsv
+python3 $S/tm.py check  "$OUT/{base}_he.tsv" series/<show> "$OUT/{base}_cues.json"   # name consistency
+python3 $S/tm.py learn  "$OUT/{base}_cues.json" "$OUT/{base}_he.tsv" series/<show>  # after approval
+```
+
+Read `glossary.tsv` before translating any episode. Opening songs, transformation calls and
+recurring lines come out identical in every episode.
+
+### Long episodes and films (30 min – 3 h)
+
+- Run `transcribe.py` in the background. On 4 CPU cores a 32-min episode takes ~20-25 min. RAM stays
+  under ~3 GB regardless of length (tested 32 min).
+- Translate `_to_translate.txt` / `_todo.txt` in chunks of ~150 cues; after each chunk append to the
+  TSV, so an interrupted session can continue from the last id.
+
 ## Step 4: Build the professional SRT
 
 ```bash

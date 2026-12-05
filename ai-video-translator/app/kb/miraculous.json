@@ -1,0 +1,2836 @@
+{
+ "name": "Miraculous: Tales of Ladybug & Cat Noir",
+ "version": 1,
+ "entries": [
+  {
+   "id": "ladybug",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Ladybug"
+    ],
+    "en": [
+     "Ladybug"
+    ],
+    "pt": [
+     "Ladybug"
+    ],
+    "es": [
+     "Ladybug"
+    ]
+   },
+   "he": [
+    "חיפושית",
+    "ליידיבאג"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "The Hebrew dub translates \"Ladybug\" into Hebrew (TV Tropes, DubNameChange). User calls the show \"החיפושית המופלאה\".",
+   "rewrite": {}
+  },
+  {
+   "id": "cat_noir",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Chat Noir"
+    ],
+    "en": [
+     "Cat Noir"
+    ],
+    "pt": [
+     "Cat Noir"
+    ],
+    "es": [
+     "Cat Noir"
+    ]
+   },
+   "he": [
+    "החתול השחור",
+    "קאט נואר",
+    "שה נואר"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "rena_rouge",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Rena Rouge"
+    ],
+    "en": [
+     "Rena Rouge"
+    ],
+    "pt": [
+     "Rena Rouge"
+    ],
+    "es": [
+     "Rena Rouge"
+    ]
+   },
+   "he": [
+    "רנה רוז'",
+    "רנה רוג'"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "carapace",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Carapace"
+    ],
+    "en": [
+     "Carapace"
+    ],
+    "pt": [
+     "Carapace"
+    ],
+    "es": [
+     "Carapace"
+    ]
+   },
+   "he": [
+    "קרפאס",
+    "שריון"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "queen_bee",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Queen Bee"
+    ],
+    "en": [
+     "Queen Bee"
+    ],
+    "pt": [
+     "Queen Bee",
+     "Abelha Rainha"
+    ],
+    "es": [
+     "Queen Bee"
+    ]
+   },
+   "he": [
+    "מלכת הדבורים",
+    "קווין בי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "viperion",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Viperion"
+    ],
+    "en": [
+     "Viperion"
+    ],
+    "pt": [
+     "Viperion"
+    ],
+    "es": [
+     "Viperion"
+    ]
+   },
+   "he": [
+    "ויפריון"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "ryuko",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Ryuko"
+    ],
+    "en": [
+     "Ryuko"
+    ],
+    "pt": [
+     "Ryuko"
+    ],
+    "es": [
+     "Ryuko"
+    ]
+   },
+   "he": [
+    "ריוקו"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "pegasus",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Pegasus"
+    ],
+    "en": [
+     "Pegasus"
+    ],
+    "pt": [
+     "Pegasus",
+     "Pégaso"
+    ],
+    "es": [
+     "Pegaso"
+    ]
+   },
+   "he": [
+    "פגסוס"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "bunnyx",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Bunnyx"
+    ],
+    "en": [
+     "Bunnyx"
+    ],
+    "pt": [
+     "Bunnyx"
+    ],
+    "es": [
+     "Bunnyx"
+    ]
+   },
+   "he": [
+    "באניקס"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "multimouse",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Multisouris"
+    ],
+    "en": [
+     "Multimouse"
+    ],
+    "pt": [
+     "Multimouse",
+     "Multirrato"
+    ],
+    "es": [
+     "Multimouse"
+    ]
+   },
+   "he": [
+    "מולטימאוס",
+    "רב-עכבר"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "king_monkey",
+   "type": "hero",
+   "names": {
+    "fr": [
+     "Roi Singe"
+    ],
+    "en": [
+     "King Monkey"
+    ],
+    "pt": [
+     "Rei Macaco"
+    ],
+    "es": [
+     "Rey Mono"
+    ]
+   },
+   "he": [
+    "המלך קוף"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "hawk_moth",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Papillon",
+     "Le Papillon"
+    ],
+    "en": [
+     "Hawk Moth",
+     "Hawkmoth"
+    ],
+    "pt": [
+     "Hawk Moth"
+    ],
+    "es": [
+     "Lepidóptero",
+     "Hawk Moth"
+    ]
+   },
+   "he": [
+    "הוק מות'",
+    "הפרפר"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "French original: Le Papillon (the Butterfly).",
+   "rewrite": {}
+  },
+  {
+   "id": "mayura",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Mayura"
+    ],
+    "en": [
+     "Mayura"
+    ],
+    "pt": [
+     "Mayura"
+    ],
+    "es": [
+     "Mayura"
+    ]
+   },
+   "he": [
+    "מאיורה"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "shadow_moth",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Papillombre"
+    ],
+    "en": [
+     "Shadow Moth"
+    ],
+    "pt": [
+     "Shadow Moth"
+    ],
+    "es": [
+     "Shadow Moth"
+    ]
+   },
+   "he": [
+    "שאדו מות'",
+    "פרפר הצל"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "monarch",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Monarque"
+    ],
+    "en": [
+     "Monarch"
+    ],
+    "pt": [
+     "Monarca"
+    ],
+    "es": [
+     "Monarca"
+    ]
+   },
+   "he": [
+    "מונרך",
+    "המונרך"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "chat_blanc",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Chat Blanc"
+    ],
+    "en": [
+     "Chat Blanc"
+    ],
+    "pt": [
+     "Chat Blanc"
+    ],
+    "es": [
+     "Chat Blanc"
+    ]
+   },
+   "he": [
+    "החתול הלבן",
+    "שה בלאן"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "volpina",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Volpina"
+    ],
+    "en": [
+     "Volpina"
+    ],
+    "pt": [
+     "Volpina"
+    ],
+    "es": [
+     "Volpina"
+    ]
+   },
+   "he": [
+    "וולפינה"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "lady_wifi",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Lady Wifi"
+    ],
+    "en": [
+     "Lady Wifi"
+    ],
+    "pt": [
+     "Lady Wifi"
+    ],
+    "es": [
+     "Lady Wifi"
+    ]
+   },
+   "he": [
+    "ליידי וייפיי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "stoneheart",
+   "type": "villain",
+   "names": {
+    "fr": [
+     "Cœur de pierre",
+     "Coeur de pierre"
+    ],
+    "en": [
+     "Stoneheart"
+    ],
+    "pt": [
+     "Coração de Pedra"
+    ],
+    "es": [
+     "Corazón de Piedra"
+    ]
+   },
+   "he": [
+    "לב האבן"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_marinette",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Marinette"
+    ],
+    "en": [
+     "Marinette"
+    ],
+    "pt": [
+     "Marinette"
+    ],
+    "es": [
+     "Marinette"
+    ]
+   },
+   "he": [
+    "מרינט"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_dupain_cheng",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Dupain-Cheng"
+    ],
+    "en": [
+     "Dupain-Cheng"
+    ],
+    "pt": [
+     "Dupain-Cheng"
+    ],
+    "es": [
+     "Dupain-Cheng"
+    ]
+   },
+   "he": [
+    "דופן-צ'נג"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_adrien",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Adrien"
+    ],
+    "en": [
+     "Adrien"
+    ],
+    "pt": [
+     "Adrien"
+    ],
+    "es": [
+     "Adrien"
+    ]
+   },
+   "he": [
+    "אדריאן"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_agreste",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Agreste"
+    ],
+    "en": [
+     "Agreste"
+    ],
+    "pt": [
+     "Agreste"
+    ],
+    "es": [
+     "Agreste"
+    ]
+   },
+   "he": [
+    "אגרסט"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_alya",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Alya"
+    ],
+    "en": [
+     "Alya"
+    ],
+    "pt": [
+     "Alya"
+    ],
+    "es": [
+     "Alya"
+    ]
+   },
+   "he": [
+    "אליה"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_cesaire",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Césaire"
+    ],
+    "en": [
+     "Cesaire"
+    ],
+    "pt": [
+     "Césaire"
+    ],
+    "es": [
+     "Césaire"
+    ]
+   },
+   "he": [
+    "סזר"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_nino",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Nino"
+    ],
+    "en": [
+     "Nino"
+    ],
+    "pt": [
+     "Nino"
+    ],
+    "es": [
+     "Nino"
+    ]
+   },
+   "he": [
+    "נינו"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_chloe",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Chloé"
+    ],
+    "en": [
+     "Chloe"
+    ],
+    "pt": [
+     "Chloé"
+    ],
+    "es": [
+     "Chloé"
+    ]
+   },
+   "he": [
+    "קלואי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_bourgeois",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Bourgeois"
+    ],
+    "en": [
+     "Bourgeois"
+    ],
+    "pt": [
+     "Bourgeois"
+    ],
+    "es": [
+     "Bourgeois"
+    ]
+   },
+   "he": [
+    "בורז'ואה"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_gabriel",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Gabriel"
+    ],
+    "en": [
+     "Gabriel"
+    ],
+    "pt": [
+     "Gabriel"
+    ],
+    "es": [
+     "Gabriel"
+    ]
+   },
+   "he": [
+    "גבריאל"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_nathalie",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Nathalie"
+    ],
+    "en": [
+     "Nathalie"
+    ],
+    "pt": [
+     "Nathalie"
+    ],
+    "es": [
+     "Nathalie"
+    ]
+   },
+   "he": [
+    "נטלי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_lila",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Lila"
+    ],
+    "en": [
+     "Lila"
+    ],
+    "pt": [
+     "Lila"
+    ],
+    "es": [
+     "Lila"
+    ]
+   },
+   "he": [
+    "לילה"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_luka",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Luka"
+    ],
+    "en": [
+     "Luka"
+    ],
+    "pt": [
+     "Luka"
+    ],
+    "es": [
+     "Luka"
+    ]
+   },
+   "he": [
+    "לוקה"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_kagami",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Kagami"
+    ],
+    "en": [
+     "Kagami"
+    ],
+    "pt": [
+     "Kagami"
+    ],
+    "es": [
+     "Kagami"
+    ]
+   },
+   "he": [
+    "קגאמי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_felix",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Félix"
+    ],
+    "en": [
+     "Felix"
+    ],
+    "pt": [
+     "Félix"
+    ],
+    "es": [
+     "Félix"
+    ]
+   },
+   "he": [
+    "פליקס"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_sabine",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Sabine"
+    ],
+    "en": [
+     "Sabine"
+    ],
+    "pt": [
+     "Sabine"
+    ],
+    "es": [
+     "Sabine"
+    ]
+   },
+   "he": [
+    "סבין"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_tom",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Tom"
+    ],
+    "en": [
+     "Tom"
+    ],
+    "pt": [
+     "Tom"
+    ],
+    "es": [
+     "Tom"
+    ]
+   },
+   "he": [
+    "טום"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_max",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Max"
+    ],
+    "en": [
+     "Max"
+    ],
+    "pt": [
+     "Max"
+    ],
+    "es": [
+     "Max"
+    ]
+   },
+   "he": [
+    "מקס"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_kim",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Kim"
+    ],
+    "en": [
+     "Kim"
+    ],
+    "pt": [
+     "Kim"
+    ],
+    "es": [
+     "Kim"
+    ]
+   },
+   "he": [
+    "קים"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_alix",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Alix"
+    ],
+    "en": [
+     "Alix"
+    ],
+    "pt": [
+     "Alix"
+    ],
+    "es": [
+     "Alix"
+    ]
+   },
+   "he": [
+    "אליקס"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_rose",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Rose"
+    ],
+    "en": [
+     "Rose"
+    ],
+    "pt": [
+     "Rose"
+    ],
+    "es": [
+     "Rose"
+    ]
+   },
+   "he": [
+    "רוז"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_juleka",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Juleka"
+    ],
+    "en": [
+     "Juleka"
+    ],
+    "pt": [
+     "Juleka"
+    ],
+    "es": [
+     "Juleka"
+    ]
+   },
+   "he": [
+    "ג'ולקה"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_mylene",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Mylène"
+    ],
+    "en": [
+     "Mylene"
+    ],
+    "pt": [
+     "Mylène"
+    ],
+    "es": [
+     "Mylène"
+    ]
+   },
+   "he": [
+    "מילן"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_ivan",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Ivan"
+    ],
+    "en": [
+     "Ivan"
+    ],
+    "pt": [
+     "Ivan"
+    ],
+    "es": [
+     "Ivan"
+    ]
+   },
+   "he": [
+    "איוון"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_nathaniel",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Nathaniel"
+    ],
+    "en": [
+     "Nathaniel"
+    ],
+    "pt": [
+     "Nathaniel"
+    ],
+    "es": [
+     "Nathaniel"
+    ]
+   },
+   "he": [
+    "נתנאל"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_sabrina",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Sabrina"
+    ],
+    "en": [
+     "Sabrina"
+    ],
+    "pt": [
+     "Sabrina"
+    ],
+    "es": [
+     "Sabrina"
+    ]
+   },
+   "he": [
+    "סברינה"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_zoe",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Zoé"
+    ],
+    "en": [
+     "Zoe"
+    ],
+    "pt": [
+     "Zoé"
+    ],
+    "es": [
+     "Zoé"
+    ]
+   },
+   "he": [
+    "זואי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_marc",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Marc"
+    ],
+    "en": [
+     "Marc"
+    ],
+    "pt": [
+     "Marc"
+    ],
+    "es": [
+     "Marc"
+    ]
+   },
+   "he": [
+    "מארק"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_manon",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Manon"
+    ],
+    "en": [
+     "Manon"
+    ],
+    "pt": [
+     "Manon"
+    ],
+    "es": [
+     "Manon"
+    ]
+   },
+   "he": [
+    "מנון"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_nadja",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Nadja"
+    ],
+    "en": [
+     "Nadja"
+    ],
+    "pt": [
+     "Nadja"
+    ],
+    "es": [
+     "Nadja"
+    ]
+   },
+   "he": [
+    "נדיה"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_jagged_stone",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Jagged Stone"
+    ],
+    "en": [
+     "Jagged Stone"
+    ],
+    "pt": [
+     "Jagged Stone"
+    ],
+    "es": [
+     "Jagged Stone"
+    ]
+   },
+   "he": [
+    "ג'אגד סטון"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_bustier",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Bustier"
+    ],
+    "en": [
+     "Bustier"
+    ],
+    "pt": [
+     "Bustier"
+    ],
+    "es": [
+     "Bustier"
+    ]
+   },
+   "he": [
+    "בוסטייה"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_damocles",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Damoclès"
+    ],
+    "en": [
+     "Damocles"
+    ],
+    "pt": [
+     "Damoclès"
+    ],
+    "es": [
+     "Damoclès"
+    ]
+   },
+   "he": [
+    "דמוקלס"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_wang_fu",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Wang Fu"
+    ],
+    "en": [
+     "Wang Fu"
+    ],
+    "pt": [
+     "Wang Fu"
+    ],
+    "es": [
+     "Wang Fu"
+    ]
+   },
+   "he": [
+    "וואנג פו"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_marianne",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Marianne"
+    ],
+    "en": [
+     "Marianne"
+    ],
+    "pt": [
+     "Marianne"
+    ],
+    "es": [
+     "Marianne"
+    ]
+   },
+   "he": [
+    "מריאן"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_su_han",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Su-Han"
+    ],
+    "en": [
+     "Su-Han"
+    ],
+    "pt": [
+     "Su-Han"
+    ],
+    "es": [
+     "Su-Han"
+    ]
+   },
+   "he": [
+    "סו-האן"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_amelie",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Amélie"
+    ],
+    "en": [
+     "Amelie"
+    ],
+    "pt": [
+     "Amélie"
+    ],
+    "es": [
+     "Amélie"
+    ]
+   },
+   "he": [
+    "אמלי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_emilie",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Émilie"
+    ],
+    "en": [
+     "Émilie"
+    ],
+    "pt": [
+     "Émilie"
+    ],
+    "es": [
+     "Émilie"
+    ]
+   },
+   "he": [
+    "אמילי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "c_gorizilla",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Gorizilla"
+    ],
+    "en": [
+     "Gorizilla"
+    ],
+    "pt": [
+     "Gorizilla"
+    ],
+    "es": [
+     "Gorizilla"
+    ]
+   },
+   "he": [
+    "גוריזילה"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "master_fu",
+   "type": "character",
+   "names": {
+    "fr": [
+     "Maître Fu"
+    ],
+    "en": [
+     "Master Fu"
+    ],
+    "pt": [
+     "Mestre Fu"
+    ],
+    "es": [
+     "Maestro Fu"
+    ]
+   },
+   "he": [
+    "המאסטר פו",
+    "מאסטר פו"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_tikki",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Tikki"
+    ],
+    "en": [
+     "Tikki"
+    ],
+    "pt": [
+     "Tikki"
+    ],
+    "es": [
+     "Tikki"
+    ]
+   },
+   "he": [
+    "טיקי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_plagg",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Plagg"
+    ],
+    "en": [
+     "Plagg"
+    ],
+    "pt": [
+     "Plagg"
+    ],
+    "es": [
+     "Plagg"
+    ]
+   },
+   "he": [
+    "פלאג"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_wayzz",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Wayzz"
+    ],
+    "en": [
+     "Wayzz"
+    ],
+    "pt": [
+     "Wayzz"
+    ],
+    "es": [
+     "Wayzz"
+    ]
+   },
+   "he": [
+    "וייז"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_trixx",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Trixx"
+    ],
+    "en": [
+     "Trixx"
+    ],
+    "pt": [
+     "Trixx"
+    ],
+    "es": [
+     "Trixx"
+    ]
+   },
+   "he": [
+    "טריקס"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_pollen",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Pollen"
+    ],
+    "en": [
+     "Pollen"
+    ],
+    "pt": [
+     "Pollen"
+    ],
+    "es": [
+     "Pollen"
+    ]
+   },
+   "he": [
+    "פולן"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_nooroo",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Nooroo"
+    ],
+    "en": [
+     "Nooroo"
+    ],
+    "pt": [
+     "Nooroo"
+    ],
+    "es": [
+     "Nooroo"
+    ]
+   },
+   "he": [
+    "נורו"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_duusu",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Duusu"
+    ],
+    "en": [
+     "Duusu"
+    ],
+    "pt": [
+     "Duusu"
+    ],
+    "es": [
+     "Duusu"
+    ]
+   },
+   "he": [
+    "דוסו"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_sass",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Sass"
+    ],
+    "en": [
+     "Sass"
+    ],
+    "pt": [
+     "Sass"
+    ],
+    "es": [
+     "Sass"
+    ]
+   },
+   "he": [
+    "סאס"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_longg",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Longg"
+    ],
+    "en": [
+     "Longg"
+    ],
+    "pt": [
+     "Longg"
+    ],
+    "es": [
+     "Longg"
+    ]
+   },
+   "he": [
+    "לונג"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_kaalki",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Kaalki"
+    ],
+    "en": [
+     "Kaalki"
+    ],
+    "pt": [
+     "Kaalki"
+    ],
+    "es": [
+     "Kaalki"
+    ]
+   },
+   "he": [
+    "קאלקי"
+   ],
+   "status": "unverified",
+   "gender": "f",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_fluff",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Fluff"
+    ],
+    "en": [
+     "Fluff"
+    ],
+    "pt": [
+     "Fluff"
+    ],
+    "es": [
+     "Fluff"
+    ]
+   },
+   "he": [
+    "פלאף"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_mullo",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Mullo"
+    ],
+    "en": [
+     "Mullo"
+    ],
+    "pt": [
+     "Mullo"
+    ],
+    "es": [
+     "Mullo"
+    ]
+   },
+   "he": [
+    "מולו"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_xuppu",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Xuppu"
+    ],
+    "en": [
+     "Xuppu"
+    ],
+    "pt": [
+     "Xuppu"
+    ],
+    "es": [
+     "Xuppu"
+    ]
+   },
+   "he": [
+    "שופו"
+   ],
+   "status": "unverified",
+   "gender": "m",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_roaar",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Roaar"
+    ],
+    "en": [
+     "Roaar"
+    ],
+    "pt": [
+     "Roaar"
+    ],
+    "es": [
+     "Roaar"
+    ]
+   },
+   "he": [
+    "רואר"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_ziggy",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Ziggy"
+    ],
+    "en": [
+     "Ziggy"
+    ],
+    "pt": [
+     "Ziggy"
+    ],
+    "es": [
+     "Ziggy"
+    ]
+   },
+   "he": [
+    "זיגי"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_barkk",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Barkk"
+    ],
+    "en": [
+     "Barkk"
+    ],
+    "pt": [
+     "Barkk"
+    ],
+    "es": [
+     "Barkk"
+    ]
+   },
+   "he": [
+    "בארק"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_stompp",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Stompp"
+    ],
+    "en": [
+     "Stompp"
+    ],
+    "pt": [
+     "Stompp"
+    ],
+    "es": [
+     "Stompp"
+    ]
+   },
+   "he": [
+    "סטומפ"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_daizzi",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Daizzi"
+    ],
+    "en": [
+     "Daizzi"
+    ],
+    "pt": [
+     "Daizzi"
+    ],
+    "es": [
+     "Daizzi"
+    ]
+   },
+   "he": [
+    "דייזי"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "k_orikko",
+   "type": "kwami",
+   "names": {
+    "fr": [
+     "Orikko"
+    ],
+    "en": [
+     "Orikko"
+    ],
+    "pt": [
+     "Orikko"
+    ],
+    "es": [
+     "Orikko"
+    ]
+   },
+   "he": [
+    "אוריקו"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "miraculous",
+   "type": "term",
+   "names": {
+    "fr": [
+     "Miraculous"
+    ],
+    "en": [
+     "Miraculous",
+     "Miraculouses"
+    ],
+    "pt": [
+     "Miraculous"
+    ],
+    "es": [
+     "Miraculous"
+    ]
+   },
+   "he": [
+    "מירקולוס",
+    "מופלא"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "Magic jewels that give powers.",
+   "rewrite": {}
+  },
+  {
+   "id": "kwami",
+   "type": "term",
+   "names": {
+    "fr": [
+     "kwami",
+     "kwamis"
+    ],
+    "en": [
+     "kwami",
+     "kwamis"
+    ],
+    "pt": [
+     "kwami",
+     "kwamis"
+    ],
+    "es": [
+     "kwami",
+     "kwamis"
+    ]
+   },
+   "he": [
+    "קוואמי"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "akuma",
+   "type": "term",
+   "names": {
+    "fr": [
+     "akuma",
+     "akumas"
+    ],
+    "en": [
+     "akuma",
+     "akumas"
+    ],
+    "pt": [
+     "akuma",
+     "akumas"
+    ],
+    "es": [
+     "akuma",
+     "akumas"
+    ]
+   },
+   "he": [
+    "אקומה"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "amok",
+   "type": "term",
+   "names": {
+    "fr": [
+     "amok",
+     "amoks"
+    ],
+    "en": [
+     "amok",
+     "amoks"
+    ],
+    "pt": [
+     "amok",
+     "amoks"
+    ],
+    "es": [
+     "amok",
+     "amoks"
+    ]
+   },
+   "he": [
+    "אמוק"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "sentimonster",
+   "type": "term",
+   "names": {
+    "fr": [
+     "sentimonstre",
+     "sentimonstres"
+    ],
+    "en": [
+     "sentimonster",
+     "sentimonsters"
+    ],
+    "pt": [
+     "sentimonstro",
+     "sentimonstros"
+    ],
+    "es": [
+     "sentimonstruo",
+     "sentimonstruos"
+    ]
+   },
+   "he": [
+    "סנטימפלץ",
+    "סנטימונסטר"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "guardian",
+   "type": "term",
+   "names": {
+    "fr": [
+     "Gardien",
+     "Gardienne"
+    ],
+    "en": [
+     "Guardian"
+    ],
+    "pt": [
+     "Guardião",
+     "Guardiã"
+    ],
+    "es": [
+     "Guardián",
+     "Guardiana"
+    ]
+   },
+   "he": [
+    "השומר",
+    "השומרת"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "miracle_box",
+   "type": "term",
+   "names": {
+    "fr": [
+     "Boîte à Miraculous",
+     "Miracle Box"
+    ],
+    "en": [
+     "Miracle Box"
+    ],
+    "pt": [
+     "Caixa dos Miraculous",
+     "Miracle Box"
+    ],
+    "es": [
+     "Caja de los Miraculous"
+    ]
+   },
+   "he": [
+    "תיבת המירקולוס"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "akumatize",
+   "type": "term",
+   "names": {
+    "fr": [
+     "akumatisé",
+     "akumatisée",
+     "akumatiser"
+    ],
+    "en": [
+     "akumatized",
+     "akumatize"
+    ],
+    "pt": [
+     "akumatizado",
+     "akumatizada",
+     "akumatizou",
+     "akumatizar"
+    ],
+    "es": [
+     "akumatizado",
+     "akumatizada"
+    ]
+   },
+   "he": [
+    "הפך לנבל",
+    "עבר אקומה"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "Verb: replaced by its meaning before machine translation so the grammar stays correct.",
+   "rewrite": {
+    "fr": [
+     [
+      "\\ba akumatisé\\b",
+      "a transformé en super-vilain"
+     ],
+     [
+      "\\bakumatisée?s?\\b",
+      "transformé en super-vilain"
+     ]
+    ],
+    "pt": [
+     [
+      "\\bakumatizou\\b",
+      "transformou em supervilão"
+     ],
+     [
+      "\\bakumatizad[oa]s?\\b",
+      "transformado em supervilão"
+     ],
+     [
+      "\\bakumatizar\\b",
+      "transformar em supervilão"
+     ]
+    ],
+    "en": [
+     [
+      "\\bakumatized\\b",
+      "turned into a supervillain"
+     ],
+     [
+      "\\bakumatize\\b",
+      "turn into a supervillain"
+     ]
+    ],
+    "es": [
+     [
+      "\\bakumatizad[oa]s?\\b",
+      "convertido en supervillano"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lucky_charm",
+   "type": "power",
+   "names": {
+    "fr": [
+     "Lucky Charm"
+    ],
+    "en": [
+     "Lucky Charm"
+    ],
+    "pt": [
+     "Lucky Charm"
+    ],
+    "es": [
+     "Lucky Charm"
+    ]
+   },
+   "he": [
+    "קסם המזל",
+    "לאקי צ'ארם"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "Ladybug's creation power.",
+   "rewrite": {}
+  },
+  {
+   "id": "miraculous_ladybug",
+   "type": "power",
+   "names": {
+    "fr": [
+     "Miraculous Ladybug"
+    ],
+    "en": [
+     "Miraculous Ladybug"
+    ],
+    "pt": [
+     "Miraculous Ladybug"
+    ],
+    "es": [
+     "Miraculous Ladybug"
+    ]
+   },
+   "he": [
+    "חיפושית מופלאה!",
+    "מירקולוס ליידיבאג!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "The magic fix-everything spell at the end of each fight.",
+   "rewrite": {}
+  },
+  {
+   "id": "cataclysm",
+   "type": "power",
+   "names": {
+    "fr": [
+     "Cataclysme"
+    ],
+    "en": [
+     "Cataclysm"
+    ],
+    "pt": [
+     "Cataclismo"
+    ],
+    "es": [
+     "Cataclismo"
+    ]
+   },
+   "he": [
+    "הרס כולל",
+    "קטקליזם"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "mirage",
+   "type": "power",
+   "names": {
+    "fr": [
+     "Mirage"
+    ],
+    "en": [
+     "Mirage"
+    ],
+    "pt": [
+     "Miragem"
+    ],
+    "es": [
+     "Espejismo"
+    ]
+   },
+   "he": [
+    "מירז'",
+    "אשליה"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "shellter",
+   "type": "power",
+   "names": {
+    "fr": [
+     "Protection"
+    ],
+    "en": [
+     "Shell-ter",
+     "Shellter"
+    ],
+    "pt": [
+     "Proteção"
+    ],
+    "es": [
+     "Protección"
+    ]
+   },
+   "he": [
+    "מגן"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "venom",
+   "type": "power",
+   "names": {
+    "fr": [
+     "Venin"
+    ],
+    "en": [
+     "Venom"
+    ],
+    "pt": [
+     "Veneno"
+    ],
+    "es": [
+     "Veneno"
+    ]
+   },
+   "he": [
+    "עוקץ",
+    "ארס"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "second_chance",
+   "type": "power",
+   "names": {
+    "fr": [
+     "Seconde chance"
+    ],
+    "en": [
+     "Second Chance"
+    ],
+    "pt": [
+     "Segunda Chance"
+    ],
+    "es": [
+     "Segunda Oportunidad"
+    ]
+   },
+   "he": [
+    "הזדמנות שנייה"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "burrow",
+   "type": "power",
+   "names": {
+    "fr": [
+     "Terrier"
+    ],
+    "en": [
+     "Burrow"
+    ],
+    "pt": [
+     "Toca"
+    ],
+    "es": [
+     "Madriguera"
+    ]
+   },
+   "he": [
+    "מחילה"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "multitude",
+   "type": "power",
+   "names": {
+    "fr": [
+     "Multitude"
+    ],
+    "en": [
+     "Multitude"
+    ],
+    "pt": [
+     "Multitude"
+    ],
+    "es": [
+     "Multitude"
+    ]
+   },
+   "he": [
+    "ריבוי",
+    "מולטיטוד"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "voyage",
+   "type": "power",
+   "names": {
+    "fr": [
+     "Voyage"
+    ],
+    "en": [
+     "Voyage"
+    ],
+    "pt": [
+     "Viagem"
+    ],
+    "es": [
+     "Viaje"
+    ]
+   },
+   "he": [
+    "מסע"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "spots_on",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Tikki, transforme-moi"
+    ],
+    "en": [
+     "Tikki, spots on"
+    ],
+    "pt": [
+     "Tikki, transformar"
+    ],
+    "es": [
+     "Tikki, motas"
+    ]
+   },
+   "he": [
+    "טיקי, תהפכי אותי!",
+    "טיקי, נקודות!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "Marinette transforms.",
+   "rewrite": {}
+  },
+  {
+   "id": "claws_out",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Plagg, transforme-moi"
+    ],
+    "en": [
+     "Plagg, claws out"
+    ],
+    "pt": [
+     "Plagg, transformar"
+    ],
+    "es": [
+     "Plagg, garras fuera"
+    ]
+   },
+   "he": [
+    "פלאג, תהפוך אותי!",
+    "פלאג, טפרים בחוץ!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "Adrien transforms.",
+   "rewrite": {}
+  },
+  {
+   "id": "spots_off",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Détransforme-moi"
+    ],
+    "en": [
+     "Spots off"
+    ],
+    "pt": [
+     "Destransformar"
+    ],
+    "es": [
+     "Motas fuera"
+    ]
+   },
+   "he": [
+    "תחזירי אותי!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "claws_in",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Détransforme-moi"
+    ],
+    "en": [
+     "Claws in"
+    ],
+    "pt": [
+     "Destransformar"
+    ],
+    "es": [
+     "Garras dentro"
+    ]
+   },
+   "he": [
+    "תחזיר אותי!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "pound_it",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Bien joué"
+    ],
+    "en": [
+     "Pound it"
+    ],
+    "pt": [
+     "Mandou bem"
+    ],
+    "es": [
+     "Bien hecho"
+    ]
+   },
+   "he": [
+    "כל הכבוד!",
+    "תן כיף!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "Fist-bump catchphrase after a win. PT form unverified.",
+   "rewrite": {}
+  },
+  {
+   "id": "bye_butterfly",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Au revoir, petit papillon"
+    ],
+    "en": [
+     "Bye bye, little butterfly"
+    ],
+    "pt": [
+     "Tchau, tchau, borboletinha"
+    ],
+    "es": [
+     "Adiós, pequeña mariposa"
+    ]
+   },
+   "he": [
+    "להתראות, פרפר קטן"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "PT form unverified.",
+   "rewrite": {}
+  },
+  {
+   "id": "no_more_evil",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Libère-toi du mal, petit Akuma"
+    ],
+    "en": [
+     "No more evil-doing for you, little akuma"
+    ],
+    "pt": [
+     "Chega de maldade, pequeno akuma"
+    ],
+    "es": [
+     "Se acabó el mal, pequeño akuma"
+    ]
+   },
+   "he": [
+    "די לרוע, אקומה קטן!"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "PT/ES forms unverified.",
+   "rewrite": {}
+  },
+  {
+   "id": "fly_akuma",
+   "type": "phrase",
+   "names": {
+    "fr": [
+     "Envole-toi, petit akuma"
+    ],
+    "en": [
+     "Fly away, my little akuma"
+    ],
+    "pt": [
+     "Voe, meu pequeno akuma",
+     "Voa, meu pequeno akuma"
+    ],
+    "es": [
+     "Vuela, mi pequeño akuma"
+    ]
+   },
+   "he": [
+    "עוף, אקומה קטן שלי"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "paris",
+   "type": "place",
+   "names": {
+    "fr": [
+     "Paris"
+    ],
+    "en": [
+     "Paris"
+    ],
+    "pt": [
+     "Paris"
+    ],
+    "es": [
+     "París"
+    ]
+   },
+   "he": [
+    "פריז"
+   ],
+   "status": "verified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "eiffel",
+   "type": "place",
+   "names": {
+    "fr": [
+     "Tour Eiffel"
+    ],
+    "en": [
+     "Eiffel Tower"
+    ],
+    "pt": [
+     "Torre Eiffel"
+    ],
+    "es": [
+     "Torre Eiffel"
+    ]
+   },
+   "he": [
+    "מגדל אייפל"
+   ],
+   "status": "verified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "school",
+   "type": "place",
+   "names": {
+    "fr": [
+     "Collège Françoise Dupont"
+    ],
+    "en": [
+     "Françoise Dupont High School",
+     "Collège Françoise Dupont"
+    ],
+    "pt": [
+     "Colégio Françoise Dupont"
+    ],
+    "es": [
+     "Colegio Françoise Dupont"
+    ]
+   },
+   "he": [
+    "תיכון פרנסואז דופון"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "grand_paris",
+   "type": "place",
+   "names": {
+    "fr": [
+     "Grand Paris"
+    ],
+    "en": [
+     "Le Grand Paris"
+    ],
+    "pt": [
+     "Grand Paris"
+    ],
+    "es": [
+     "Grand Paris"
+    ]
+   },
+   "he": [
+    "מלון גרנד פריז"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "",
+   "rewrite": {}
+  },
+  {
+   "id": "liberty",
+   "type": "place",
+   "names": {
+    "fr": [
+     "Liberty"
+    ],
+    "en": [
+     "Liberty"
+    ],
+    "pt": [
+     "Liberty"
+    ],
+    "es": [
+     "Liberty"
+    ]
+   },
+   "he": [
+    "הליברטי"
+   ],
+   "status": "unverified",
+   "gender": "",
+   "note": "Luka and Juleka's houseboat.",
+   "rewrite": {}
+  }
+ ]
+}

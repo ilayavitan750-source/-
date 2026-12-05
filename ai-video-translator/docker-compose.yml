@@ -1,0 +1,10 @@
+services:
+  translator:
+    build: .
+    restart: unless-stopped
+    ports: ["8000:8000"]
+    environment:
+      - APP_PASSWORD=${APP_PASSWORD:?set APP_PASSWORD in .env}
+      - MAX_UPLOAD_GB=8
+    volumes:
+      - ./data:/data          # projects, videos, your dictionaries and models live here — back this up

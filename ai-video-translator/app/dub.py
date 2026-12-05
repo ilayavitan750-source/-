@@ -1,0 +1,153 @@
+"""
+dub.py — Hebrew dubbing, fully offline.
+
+1. Separate the original soundtrack into voice + background (UVR-MDX via sherpa-onnx).
+2. Speak each Hebrew subtitle with Piper TTS (he_IL saspeech, Hebrew phonemizer built in).
+   Each source speaker gets its own voice preset (pitch / speed), so characters stay distinct.
+3. Fit every line into its time slot (speed up to 1.45x, never earlier than the cue start).
+4. Mix: background (ducked a further 8 dB under speech to hide voice bleed) + Hebrew voices.
+"""
+import json, os, subprocess, wave, urllib.request
+import numpy as np
+
+SR = 44100
+UVR_URL = 'https://github.com/k2-fsa/sherpa-onnx/releases/download/source-separation-models/UVR_MDXNET_Main.onnx'
+PIPER_REPO, PIPER_FILE = 'rhasspy/piper-voices', 'he/he_IL/saspeech/medium/he_IL-saspeech-medium.onnx'
+
+# voice presets: name -> (pitch factor, speed factor). Pitch is shifted with formants preserved.
+VOICES = {
+    'woman':      (1.22, 1.00),
+    'man':        (0.90, 1.00),
+    'girl':       (1.38, 1.05),
+    'boy':        (1.12, 1.05),
+    'deep':       (0.78, 0.95),
+    'tiny':       (1.60, 1.12),   # kwami-like
+    'narrator':   (1.00, 0.97),
+}
+DEFAULT_CYCLE = ['woman', 'man', 'girl', 'boy', 'deep', 'tiny', 'narrator']
+
+
+def models_dir():
+    d = os.path.join(os.environ.get('DATA_DIR', 'data'), 'models'); os.makedirs(d, exist_ok=True)
+    return d
+
+
+def ensure_models():
+    uvr = os.path.join(models_dir(), 'UVR_MDXNET_Main.onnx')
+    if not os.path.exists(uvr):
+        urllib.request.urlretrieve(UVR_URL, uvr + '.part'); os.rename(uvr + '.part', uvr)
+    from huggingface_hub import hf_hub_download
+    voice = hf_hub_download(PIPER_REPO, PIPER_FILE)
+    hf_hub_download(PIPER_REPO, PIPER_FILE + '.json')
+    return uvr, voice
+
+
+def read_audio(path, sr=SR, ch=2):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-nostdin', '-i', path, '-vn', '-ac', str(ch), '-ar', str(sr),
+                          '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32).reshape(-1, ch).T.copy()
+
+
+def write_wav(path, x, sr=SR):
+    x = np.clip(x, -1, 1)
+    if x.ndim == 1:
+        x = x[None]
+    with wave.open(path, 'wb') as w:
+        w.setnchannels(x.shape[0]); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((x.T * 32767).astype(np.int16).tobytes())
+
+
+def separate(video, out_dir, progress=None):
+    """Returns path of background (no-vocals) wav, cached."""
+    bg = os.path.join(out_dir, 'background.wav')
+    if os.path.exists(bg):
+        return bg
+    import sherpa_onnx as so
+    uvr, _ = ensure_models()
+    sep = so.OfflineSourceSeparation(so.OfflineSourceSeparationConfig(model=so.OfflineSourceSeparationModelConfig(
+        uvr=so.OfflineSourceSeparationUvrModelConfig(model=uvr), num_threads=os.cpu_count())))
+    x = read_audio(video)
+    chunk = 60 * SR
+    parts = []
+    for i in range(0, x.shape[1], chunk):                   # 60 s chunks keep memory flat for long episodes
+        out = sep.process(SR, np.ascontiguousarray(x[:, i:i + chunk]))
+        stems = [np.array(s.data) for s in out.stems]
+        rms = [float(np.sqrt((s ** 2).mean())) for s in stems]
+        # the instrumental is the stem that is NOT the vocals; vocals stem is index 0 for UVR-MDX Main
+        parts.append(stems[1] if len(stems) > 1 else x[:, i:i + chunk] - stems[0])
+        if progress:
+            progress(min(1.0, (i + chunk) / x.shape[1]))
+    write_wav(bg + '.part.wav', np.concatenate(parts, axis=1)); os.rename(bg + '.part.wav', bg)
+    return bg
+
+
+_VOICE = None
+
+
+def tts(text, preset):
+    """Hebrew speech for one line → mono float32 at SR."""
+    global _VOICE
+    from piper import PiperVoice
+    if _VOICE is None:
+        _VOICE = PiperVoice.load(ensure_models()[1])
+    chunks = list(_VOICE.synthesize(text))
+    if not chunks:
+        return np.zeros(0, np.float32)
+    sr0 = chunks[0].sample_rate
+    pcm = b''.join(c.audio_int16_bytes for c in chunks)
+    pitch, speed = VOICES.get(preset, (1.0, 1.0))
+    af = f'rubberband=pitch={pitch}:tempo={speed}:formant=preserved,' if (pitch, speed) != (1.0, 1.0) else ''
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-f', 's16le', '-ar', str(sr0), '-ac', '1', '-i', '-',
+                          '-af', af + f'aresample={SR}', '-f', 'f32le', '-ac', '1', '-'],
+                         input=pcm, capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32)
+
+
+def fit(x, slot):
+    """Speed a line up (max 1.45x) so it fits its slot."""
+    dur = len(x) / SR
+    if dur <= slot or slot <= 0.2:
+        return x
+    tempo = min(1.45, dur / slot)
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-',
+                          '-af', f'rubberband=tempo={tempo:.3f}', '-f', 'f32le', '-'],
+                         input=x.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32)
+
+
+def dub(video, cues, he, speaker_voices, out_dir, progress=None):
+    """cues: [{id,start,end,speaker}] ; he: {id: text}. Returns path to dubbed audio (m4a)."""
+    os.makedirs(out_dir, exist_ok=True)
+    bg_path = separate(video, out_dir, (lambda p: progress(0.5 * p)) if progress else None)
+    bg = read_audio(bg_path)
+    n = bg.shape[1]
+    voice = np.zeros(n, np.float32)
+    duck = np.ones(n, np.float32)
+    speakers = sorted({c['speaker'] for c in cues})
+    auto = {s: DEFAULT_CYCLE[i % len(DEFAULT_CYCLE)] for i, s in enumerate(speakers)}
+    for k, c in enumerate(cues):
+        text = (he.get(c['id']) or '').strip()
+        if not text:
+            continue
+        nxt = cues[k + 1]['start'] if k + 1 < len(cues) else c['end'] + 1.0
+        slot = max(c['end'], min(nxt - 0.05, c['end'] + 0.6)) - c['start']
+        x = fit(tts(text, speaker_voices.get(c['speaker']) or auto[c['speaker']]), slot)
+        i = int(c['start'] * SR); j = min(n, i + len(x))
+        voice[i:j] += x[:j - i] * 0.95
+        a, b = max(0, i - int(0.15 * SR)), min(n, j + int(0.25 * SR))
+        duck[a:b] = 0.4                                       # extra -8 dB on the background under speech
+        if progress:
+            progress(0.5 + 0.5 * (k + 1) / len(cues))
+    # smooth the ducking envelope (50 ms) so it does not click
+    w = int(0.05 * SR); kern = np.ones(w) / w
+    duck = np.convolve(duck, kern, mode='same').astype(np.float32)
+    mix = bg * duck[None] + voice[None] * 1.0
+    peak = np.abs(mix).max() or 1
+    if peak > 0.98:
+        mix *= 0.98 / peak
+    wav = os.path.join(out_dir, 'dub_he.wav'); write_wav(wav, mix)
+    m4a = os.path.join(out_dir, 'dub_he.m4a')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-c:a', 'aac', '-b:a', '192k', m4a], check=True)
+    os.remove(wav)
+    json.dump(dict(auto_voices=auto, overrides=speaker_voices), open(os.path.join(out_dir, 'dub_voices.json'), 'w'))
+    return m4a
