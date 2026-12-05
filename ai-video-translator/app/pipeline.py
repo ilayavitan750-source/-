@@ -145,8 +145,9 @@ def st_dub(pid, P):
     cues = json.load(open(P['cues'], encoding='utf-8'))
     tr = json.load(open(P['tr'], encoding='utf-8'))
     out = dub.dub(P['src'], cues, {c['id']: tr.get(str(c['id']), {}).get('he', '') for c in cues},
-                  p.get('speaker_voices') or {}, P['work'], progress=lambda f: set_stage(pid, 'dub', f))
-    log(pid, 'דיבוב עברי מוכן')
+                  p.get('speaker_voices') or {}, P['work'], progress=lambda f: set_stage(pid, 'dub', f),
+                  clone=bool(p.get('voice_clone')))
+    log(pid, 'דיבוב עברי מוכן' + (' (בקולות המקוריים של הדמויות)' if p.get('voice_clone') else ''))
     return out
 
 

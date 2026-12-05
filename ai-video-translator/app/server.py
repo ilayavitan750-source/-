@@ -148,6 +148,8 @@ def upload_finish(uid: str, data: dict = Body(...)):
     mode = 'miraculous' if data.get('mode') == 'miraculous' else 'general'
     p = store.new_project(data.get('name') or os.path.splitext(meta['name'])[0], src, mode, data.get('dub'),
                           data.get('engine', 'auto'))
+    if data.get('voice_clone'):
+        p = store.update_project(p['id'], voice_clone=True, dub=True)
     os.remove(up_path(uid) + '.json')
     pipeline.enqueue(p['id'])
     return p
@@ -183,7 +185,7 @@ def project(pid: str):
 @app.patch('/api/projects/{pid}')
 def patch_project(pid: str, data: dict = Body(...)):
     proj(pid)
-    allowed = {k: v for k, v in data.items() if k in ('name', 'style', 'speaker_voices', 'speaker_names', 'dub', 'mode')}
+    allowed = {k: v for k, v in data.items() if k in ('name', 'style', 'speaker_voices', 'speaker_names', 'dub', 'mode', 'voice_clone')}
     return store.update_project(pid, **allowed)
 
 
@@ -215,7 +217,7 @@ def pause(pid: str):
 def render(pid: str, data: dict = Body(default={})):
     """Rebuild subtitles (+dub) + video after edits / style change."""
     proj(pid)
-    upd = {k: v for k, v in data.items() if k in ('style', 'dub', 'speaker_voices')}
+    upd = {k: v for k, v in data.items() if k in ('style', 'dub', 'speaker_voices', 'voice_clone')}
     if upd:
         store.update_project(pid, **upd)
     stages = ['subtitles', 'render'] + (['dub'] if data.get('redub', True) else [])

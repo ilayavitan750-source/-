@@ -78,6 +78,7 @@ function uploader(mode) {
   <div class="opts">
     <label class="chip ${lb ? 'on' : ''}"><input type="checkbox" id="o-mir" ${lb ? 'checked' : ''}> 🐞 מצב תרגום חיפושית המופלאה</label>
     <label class="chip"><input type="checkbox" id="o-dub"> 🎙️ גם דיבוב עברי</label>
+    <label class="chip"><input type="checkbox" id="o-clone"> 🗣️ בקולות המקוריים של הדמויות</label>
   </div>
   <div id="upst" class="card" hidden><div class="row"><b id="upname"></b><span class="sp"></span><span id="uppct" class="muted"></span></div>
     <div style="height:10px"></div><div class="bar"><i id="upbar"></i></div><div class="small muted" id="upinfo" style="margin-top:8px"></div></div>`;
@@ -90,7 +91,7 @@ function bindUploader() {
     if (!file) return;
     $('#upst').hidden = false; $('#upname').textContent = file.name;
     try {
-      const p = await uploadFile(file, {mode: $('#o-mir').checked ? 'miraculous' : 'general', dub: $('#o-dub').checked, name: file.name.replace(/\.[^.]+$/, '')},
+      const p = await uploadFile(file, {mode: $('#o-mir').checked ? 'miraculous' : 'general', dub: $('#o-dub').checked || $('#o-clone').checked, voice_clone: $('#o-clone').checked, name: file.name.replace(/\.[^.]+$/, '')},
         (f, rate, left) => { $('#upbar').style.width = (f * 100).toFixed(1) + '%'; $('#uppct').textContent = (f * 100).toFixed(0) + '%';
           $('#upinfo').textContent = `${(rate / 1e6).toFixed(1)} MB/s · נותרו כ-${fmt(left)} · אם החיבור נקטע, בחר שוב את אותו קובץ וההעלאה תמשיך מאותה נקודה`; });
       toast('ההעלאה הושלמה — התרגום התחיל'); location.hash = '#/p/' + p.id;
@@ -272,6 +273,8 @@ function dubTab(el, id) {
       <td><select data-v="${s}"><option value="">אוטומטי</option>${Object.entries(VOICES).map(([k, v]) => `<option value="${k}" ${sv[s] === k ? 'selected' : ''}>${v}</option>`).join('')}</select></td>
       <td class="small muted" style="max-width:260px">${esc(ex?.he || '')}<br><span class="t" data-seek="${ex?.start}" style="cursor:pointer;color:var(--pri2)">▶ ${fmt(ex?.start)}</span></td></tr>`; }).join('')}</table>
     <div style="height:12px"></div><label class="chip"><input type="checkbox" id="dubon" ${P.dub ? 'checked' : ''}> ליצור גרסה מדובבת לעברית</label>
+    <label class="chip"><input type="checkbox" id="clone" ${P.voice_clone ? 'checked' : ''}> 🗣️ כל דמות מדברת עברית בקול המקורי שלה</label>
+    <p class="muted small">שיבוט קול: הקול של כל דמות נלקח מהפרק עצמו. איטי יותר (כ-3 שניות עיבוד לכל שנייה של דיבור במחשב בלי כרטיס מסך) והקול דומה למקור אבל לא זהה. מתאים לצפייה אישית בלבד, לא לפרסום, כי אלה קולות של שחקנים אמיתיים.</p>
     <div style="height:12px"></div><button class="btn pri" id="savedub">שמירה ויצירת דיבוב</button>
     <p class="small muted">הדיבוב מפריד את הדיבור המקורי מהמוזיקה, משמיע את התרגום בקולות עבריים ומתאים כל משפט לזמן שלו. מנוע הקול: Piper (קוד פתוח, עובד בלי אינטרנט).</p></div>`;
   el.addEventListener('click', e => { if (e.target.dataset.seek) { const v = $('#vid'); v.currentTime = +e.target.dataset.seek; v.play(); } });
@@ -279,8 +282,8 @@ function dubTab(el, id) {
     const voices = {}, names = {};
     el.querySelectorAll('[data-v]').forEach(s => { if (s.value) voices[s.dataset.v] = s.value; });
     el.querySelectorAll('[data-n]').forEach(i => { if (i.value.trim()) names[i.dataset.n] = i.value.trim(); });
-    await api('/projects/' + id, {method: 'PATCH', body: {speaker_voices: voices, speaker_names: names, dub: $('#dubon').checked}});
-    await api(`/projects/${id}/render`, {method: 'POST', body: {dub: $('#dubon').checked, speaker_voices: voices, redub: true}});
+    await api('/projects/' + id, {method: 'PATCH', body: {speaker_voices: voices, speaker_names: names, dub: $('#dubon').checked || $('#clone').checked, voice_clone: $('#clone').checked}});
+    await api(`/projects/${id}/render`, {method: 'POST', body: {dub: $('#dubon').checked || $('#clone').checked, voice_clone: $('#clone').checked, speaker_voices: voices, redub: true}});
     toast('יוצר דיבוב…'); projectView(id);
   };
 }
