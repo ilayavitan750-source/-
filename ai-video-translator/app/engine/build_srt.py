@@ -113,8 +113,12 @@ def main():
         print(f'WARNING: translation has unknown ids {extra[:20]}')
 
     gap = 2 / a.fps
-    ev = [dict(start=c['start'], end=c['end'], speaker=c['speaker'], text=' '.join(tr[c['id']].strip(STRIP).split()))
-          for c in cues]
+    ev = []
+    for c in cues:
+        text = ' '.join(tr[c['id']].strip(STRIP).split())
+        ital = bool(re.fullmatch(r'<i>.*</i>', text))           # songs / voices from a TV, phone or off screen
+        ev.append(dict(start=c['start'], end=c['end'], speaker=c['speaker'], italic=ital,
+                       text=re.sub(r'</?i>', '', text) if ital else text))
 
     # 1) dual-speaker merge
     merged, i = [], 0
@@ -138,7 +142,7 @@ def main():
         # a speaker change inside one line, written "first speaker. -second speaker" → Netflix dialogue layout
         parts = [p.strip() for p in re.split(r'\s+-(?=\S)', e['text']) if p.strip()]
         if len(parts) == 2 and all(len(p) <= a.max_chars - 1 for p in parts):
-            final.append(dict(start=e['start'], end=e['end'], lines=['-' + parts[0], '-' + parts[1]])); continue
+            final.append(dict(start=e['start'], end=e['end'], lines=['-' + parts[0], '-' + parts[1]], italic=e.get('italic'))); continue
         if len(parts) >= 2:                                    # too long for one screen: one subtitle per speaker
             tot = sum(len(p) for p in parts); s = e['start']; queue = []
             for p in parts:
@@ -150,7 +154,7 @@ def main():
             s, t, txt = queue.pop(0)
             lines = break_lines(txt, a.max_chars)
             if lines:
-                final.append(dict(start=s, end=t, lines=lines)); continue
+                final.append(dict(start=s, end=t, lines=lines, italic=e.get('italic'))); continue
             p1, p2 = split_text(txt, a.max_chars)
             cut = s + (t - s) * len(p1) / max(1, len(p1) + len(p2))
             queue[:0] = [(s, cut, p1), (cut, t, p2)]
@@ -187,6 +191,11 @@ def main():
                     e['end'] = new_end; snapped += 1
         print(f'{len(cuts)} shot changes, {snapped} subtitle edges snapped to cuts')
 
+    # 3c) italics back on, per line, after all length checks were done on the plain text
+    for e in final:
+        if e.get('italic'):
+            e['lines'] = [f'<i>{l}</i>' for l in e['lines']]
+
     # 4) write
     rtl = a.lang in RTL
     with open(a.out, 'w', encoding='utf-8') as f:
@@ -194,8 +203,13 @@ def main():
             lines = ['‏‫' + l if rtl else l for l in e['lines']]
             f.write(f"{n}\n{ts(e['start'])} --> {ts(e['end'])}\n" + '\n'.join(lines) + '\n\n')
 
-    maxlen = max(len(l) for e in final for l in e['lines'])
-    fast = sum(1 for e in final if sum(len(l) for l in e['lines']) / max(0.01, e['end'] - e['start']) > a.cps + 3)
+    maxlen = max(len(re.sub(r'</?i>', '', l)) for e in final for l in e['lines'])
+    plain = lambda e: sum(len(re.sub(r'</?i>', '', l)) for l in e['lines'])
+    fast_list = [e for e in final if plain(e) / max(0.01, e['end'] - e['start']) > a.cps + 3]
+    fast = len(fast_list)
+    for e in fast_list:                                       # tell the reviewer which ones to shorten
+        print(f"  too fast to read ({plain(e) / max(0.01, e['end'] - e['start']):.0f} chars/s) at {ts(e['start'])}: "
+              + ' / '.join(re.sub(r'</?i>', '', l) for l in e['lines']))
     print(f'{len(cues)} cues → {len(final)} subtitles, max {maxlen} chars/line, '
           f'{sum(1 for e in final if len(e["lines"]) == 2 and e["lines"][0].startswith("-"))} dialogue events, '
           f'{fast} above {a.cps + 3:.0f} cps → {a.out}')

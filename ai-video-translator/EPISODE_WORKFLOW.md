@@ -27,7 +27,7 @@ reviewing: who is on screen, who talks to whom (gender of speaker AND addressee)
 on-screen text (signs, phone screens, TV captions — translate them in a subtitle when they matter to the story).
 The `speaker` labels from diarization are a hint only; the picture decides.
 
-## 5. Review every line by hand
+## 5. Review every line by hand (look at ALL contact sheets, not a sample)
 Read the whole episode first for the plot, then rewrite each line from the source:
 - **Names:** exactly as in `app/kb/miraculous.json`, first Hebrew form. Entries marked `verified` are the official
   Hebrew dub (Disney+ Israel): חיפושית, חתול שחור, עש לילה, מונרך, כריסאליס, מאיורה, רינה רוז', מלכת הדבורים,
@@ -45,11 +45,19 @@ Read the whole episode first for the plot, then rewrite each line from the sourc
   "ביי ביי, פרפר קטן", "חיפושית מופלאה!", "כנפיים אפלות, היעלמו!".
 - Fix ASR garbage from context and the picture; complete sentences that span cues while keeping each cue's text on
   its own time; a speaker change inside one cue is written `first line. -second line` (rendered as a two-line dialogue).
-- Songs (opening theme): translate as lyrics, in italics feel (short lines), not as dialogue.
+- **Italics:** write the whole cue as `<i>…</i>` for songs (opening theme), voices from a TV / phone / radio and
+  voices off screen; it renders in italics in the video, SRT and VTT.
+- **On-screen text** that matters (signs, phone messages, TV captions, letters): add it to the nearest cue's text or as
+  its own line, e.g. `<i>הודעה: "בואי מהר"</i>`.
 - Every cue must have text — check that no `he` is empty before rendering.
 Apply with `PUT /api/projects/<id>/cues/<cid>` `{"he": "...", "remember": false}` (true only for catchphrases).
 
-## 6. Render and check
+## 6. Reading speed
+`python3 app/engine/build_srt.py work/source_cues.json work/he.tsv /tmp/check.srt --lang he --shots work/shots.json`
+prints every subtitle that is "too fast to read" (> 20 characters/second). Shorten each one (keep the meaning, drop
+words the picture already says) until the list is empty or only has lines that cannot be shorter.
+
+## 7. Render and check
 `POST /api/projects/<id>/render` `{"dub": false, "redub": false}` (≈ 10 min). Timing: subtitles start on the cut /
 end 2 frames before it when within half a second (shot changes are detected automatically and cached in
 `work/shots.json`), max 42 characters × 2 lines, ≤ 17 characters/second where the speech allows.

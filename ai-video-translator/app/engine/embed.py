@@ -58,6 +58,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if not m:
             continue
         text = r'\N'.join(l.replace('{', '(').replace('}', ')') for l in lines[2:] if l.strip())
+        text = text.replace('<i>', r'{\i1}').replace('</i>', r'{\i0}')      # SRT italics → ASS italics
         ev.append(f'Dialogue: 0,{t(m.group(1))},{t(m.group(2))},Default,,0,0,0,,{text}')
     open(ass, 'w', encoding='utf-8').write(head + '\n'.join(ev) + '\n')
 
